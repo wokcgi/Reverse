@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140297494441",
+    "project_id": "reverse-f6be3",
+    "storage_bucket": "reverse-f6be3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140297494441:android:4a9afeb51e4141c7992eb8",
+        "android_client_info": {
+          "package_name": "com.example.reverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBukboDt5X_R4-A7ksYIM3TrYDlsclASrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

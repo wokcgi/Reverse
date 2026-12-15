@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">REVERSE</string>
+    <string name="welcome">Добро пожаловать!</string>
+    <string name="subtitle">Контролируй свою цифровую приватность</string>
+
+    <string name="privacy_score">ТВОЙ PRIVACY SCORE</string>
+    <string name="good_security">Хороший уровень защиты</string>
+    <string name="quick_actions">Инструменты приватности</string>
+    <string name="recent_checks">Последние проверки</string>
+    <string name="see_all">Все</string>
+    <string name="privacy_check">Privacy Check</string>
+    <string name="permission_check">Permission Check</string>
+    <string name="data_cleaner">Data Cleaner</string>
+    <string name="privacy_rating">Privacy Score</string>
+    <string name="privacy_description">Узнай, какие данные собирают приложения</string>
+    <string name="permission_description">Проверь доступы приложений</string>
+    <string name="cleaner_description">Управляй удалением своих данных</string>
+    <string name="score_description">Оцени уровень приватности</string>
+    <string name="home">Главная</string>
+    <string name="catalog">Каталог</string>
+    <string name="history">История</string>
+    <string name="profile">Профиль</string>
+    <string name="spotify">Spotify</string>
+    <string name="instagram">Instagram</string>
+    <string name="checked_today">Проверено сегодня</string>
+    <string name="checked_yesterday">Проверено вчера</string>
+
+    <string name="back">Назад</string>
+    <string name="back_to_home">←  На главную</string>
+    <string name="back_to_apps">←  Назад к приложениям</string>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="user_name">Имя</string>
+    <string name="user">Пользователь</string>
+    <string name="save_changes">Сохранить изменения</string>
+    <string name="cancel">Отмена</string>
+    <string name="done">Готово</string>
+    <string name="open">Открыть</string>
+    <string name="app_icon">Иконка приложения</string>
+
+    <string name="catalog_title">Каталог инструментов</string>
+    <string name="catalog_subtitle">Выбери инструмент для работы с цифровой приватностью</string>
+
+    <string name="my_apps">Мои приложения</string>
+    <string name="app_scanning_subtitle">Сканирование установленных приложений</string>
+    <string name="search_app">Поиск приложения...</string>
+    <string name="filter_apps">Фильтр приложений</string>
+    <string name="sort_apps">Сортировка приложений</string>
+    <string name="scan_phone">⟳  Сканировать телефон</string>
+    <string name="found_apps">Найдено приложений: 0</string>
+
+    <string name="app_analysis">Анализ приложения</string>
+    <string name="check_results">Результаты проверки</string>
+    <string name="privacy_assessment">Оценка конфиденциальности</string>
+    <string name="out_of_100">из 100</string>
+    <string name="risk_assessment">Оценка риска</string>
+    <string name="permission_based_assessment">Оценка на основе разрешений</string>
+    <string name="what_to_watch">На что обратить внимание</string>
+    <string name="app_permissions">Разрешения приложения</string>
+    <string name="requested">Запрошено</string>
+    <string name="granted">Предоставлено</string>
+    <string name="no_permissions">Приложение не запрашивает разрешения</string>
+    <string name="personal_data_management">Управление персональными данными</string>
+    <string name="how_to_delete_data">Как запросить удаление данных?</string>
+    <string name="procedure">Порядок действий</string>
+    <string name="deletion_step_1">01   Найди раздел конфиденциальности в сервисе</string>
+    <string name="deletion_step_2">02   Подготовь запрос на удаление данных</string>
+    <string name="deletion_step_3">03   Отправь запрос официальному сервису</string>
+    <string name="deletion_step_4">04   Сохрани подтверждение и отслеживай ответ</string>
+    <string name="prepare_request">Подготовить заявление</string>
+    <string name="analysis_disclaimer">Результаты основаны на разрешениях Android и не являются подтверждением фактического сбора или передачи данных приложением.</string>
+
+    <string name="history_title">История проверок</string>
+    <string name="previous_check_results">Результаты предыдущих проверок</string>
+    <string name="export_data">Экспортировать данные</string>
+    <string name="clear">Очистить</string>
+
+    <string name="login_subtitle">Войдите в свой аккаунт</string>
+    <string name="login">Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="continue_as_guest">Продолжить как гость</string>
+
+    <string name="registration">Регистрация</string>
+    <string name="your_name">Ваше имя</string>
+    <string name="password_min_length">Пароль (не менее 6 символов)</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="create_account">Создать аккаунт</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+
+    <string name="my_profile">Мой профиль</string>
+    <string name="guest_profile_message">Вы не вошли в аккаунт\n\nВойдите в аккаунт, чтобы сохранять личные данные и просматривать статистику.</string>
+    <string name="email_not_specified">Электронная почта не указана</string>
+    <string name="free_plan">FREE PLAN</string>
+    <string name="notifications">Уведомления</string>
+    <string name="weekly_reminders">Еженедельные напоминания</string>
+    <string name="reminder_description">REVERSE будет напоминать раз в неделю о необходимости проверить разрешения приложений и состояние приватности.</string>
+    <string name="appearance">Оформление</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="light_theme">Светлая тема</string>
+    <string name="my_statistics">Моя статистика</string>
+    <string name="checks_count">Проверок</string>
+    <string name="apps_count">Приложений</string>
+    <string name="personal_data">Личные данные</string>
+    <string name="enter_name">Введите имя</string>
+    <string name="enter_email">Введите электронную почту</string>
+    <string name="additional">Дополнительно</string>
+    <string name="reverse_premium">✦  REVERSE Premium</string>
+    <string name="premium_description">Расширенная аналитика и дополнительные возможности</string>
+    <string name="about_reverse">О приложении REVERSE</string>
+    <string name="logout">Выйти из аккаунта</string>
+    <string name="app_version">REVERSE • Версия 1.0</string>
+
+    <string name="digital_privacy">Твоя цифровая приватность</string>
+    <string name="waiting_for_check">Ожидает проверки</string>
+    <string name="check_app_to_get_score">Проверь приложение, чтобы получить оценку конфиденциальности</string>
+    <string name="device_overview">Обзор устройства</string>
+    <string name="installed_apps">Установлено приложений</string>
+    <string name="dangerous_permissions">Выдано опасных разрешений</string>
+    <string name="go_to_tools">Перейти к инструментам</string>
+    <string name="last_activity">Последняя активность</string>
+    <string name="no_saved_checks">Пока нет сохранённых проверок</string>
+    <string name="check_results_appear_here">Результаты проверок приложений будут отображаться здесь</string>
+
+    <string name="about_author">Об авторе</string>
+    <string name="author_photo">Фото автора</string>
+    <string name="author_information">Тема проекта: Система цифровой приватности\n\nДисциплина: МДК.01.03. Разработка мобильных приложений\n\nВыполнила: Адьянова Валерия Юрьевна\n\nГруппа: 405ИС-23\n\nРуководитель: Кусков Фёдор Витальевич</string>
+
+    <string name="photo_settings">Настройка фотографии</string>
+    <string name="photo_crop_instruction">Перемещай фотографию и меняй масштаб, чтобы расположить изображение внутри круга.</string>
+
+</resources>
