@@ -42,13 +42,13 @@ REVERSE – Android-приложение для просмотра устано�
 ### Backend
 
 - Python.
-- FastAPI — HTTP API.
-- Firebase Admin SDK — проверка Firebase ID token.
-- PostgreSQL — хранение пользователей, проверок, разрешений, запросов на удаление и настроек.
-- SQLAlchemy — подключение к PostgreSQL и выполнение SQL-запросов.
-- psycopg — драйвер PostgreSQL.
-- Pydantic — проверка входных JSON-моделей.
-- python-dotenv — загрузка переменных окружения.
+- FastAPI – HTTP API.
+- Firebase Admin SDK – проверка Firebase ID token.
+- PostgreSQL – хранение пользователей, проверок, разрешений, запросов на удаление и настроек.
+- SQLAlchemy – подключение к PostgreSQL и выполнение SQL-запросов.
+- psycopg – драйвер PostgreSQL.
+- Pydantic – проверка входных JSON-моделей.
+- python-dotenv – загрузка переменных окружения.
 
 ## 3. Быстрый запуск Android-приложения
 
@@ -172,21 +172,21 @@ Reverse/
 
 ### Основные компоненты
 
-- `AuthActivity`, `LoginActivity`, `RegisterActivity` — вход и регистрация.
-- `MainActivity` — главный экран.
-- `AppsActivity`, `CatalogActivity`, `AppDetailsActivity` — каталог установленных приложений и экран сведений.
-- `HistoryActivity` — история проверок.
-- `ProfileActivity`, `AvatarCropActivity` — профиль и обработка фотографии.
-- `AuthorActivity` — экран информации об авторе.
-- `data/AppScanner.kt` — получение установленных приложений.
-- `data/PermissionChecker.kt` — работа с разрешениями.
-- `logic/PrivacyRiskLevel.kt`, `logic/PrivacyScoreCalculator.kt` — логика уровней риска и расчёта оценки.
-- `data/repository/` — слой получения и сохранения данных.
-- `ui/*ViewModel.kt` — состояние и логика представления для экранов.
-- `ApiService.kt` — описание HTTP-методов backend.
-- `RetrofitClient.kt` — настройка Retrofit и базового URL.
-- `ThemeManager.kt` — управление темой.
-- `ReminderScheduler.kt`, `ReminderWorker.kt`, `NotificationHelper.kt` — планирование и показ напоминаний.
+- `AuthActivity`, `LoginActivity`, `RegisterActivity` – вход и регистрация.
+- `MainActivity` – главный экран.
+- `AppsActivity`, `CatalogActivity`, `AppDetailsActivity` – каталог установленных приложений и экран сведений.
+- `HistoryActivity` – история проверок.
+- `ProfileActivity`, `AvatarCropActivity` – профиль и обработка фотографии.
+- `AuthorActivity` – экран информации об авторе.
+- `data/AppScanner.kt` – получение установленных приложений.
+- `data/PermissionChecker.kt` – работа с разрешениями.
+- `logic/PrivacyRiskLevel.kt`, `logic/PrivacyScoreCalculator.kt` – логика уровней риска и расчёта оценки.
+- `data/repository/` – слой получения и сохранения данных.
+- `ui/*ViewModel.kt` – состояние и логика представления для экранов.
+- `ApiService.kt` – описание HTTP-методов backend.
+- `RetrofitClient.kt` – настройка Retrofit и базового URL.
+- `ThemeManager.kt` – управление темой.
+- `ReminderScheduler.kt`, `ReminderWorker.kt`, `NotificationHelper.kt` – планирование и показ напоминаний.
 
 ## 6. Архитектура
 
@@ -476,7 +476,7 @@ curl -X POST "http://localhost:8000/profile/avatar" \
 
 1. `RetrofitClient.kt` содержит локальный IP-адрес backend. Перед запуском в другой сети его нужно изменить.
 2. В манифесте включён `usesCleartextTraffic="true"`, а текущий URL использует HTTP. Для production рекомендуется HTTPS и отключение незашифрованного трафика.
-3. `QUERY_ALL_PACKAGES` используется для получения списка установленных приложений. При публикации в Google Play необходимо учитывать правила платформы и обосновать необходимость этого разрешения.
+3. `QUERY_ALL_PACKAGES` используется для получения списка установленных приложений.
 4. `google-services.json` и `local.properties` не включены в текстовую выгрузку исходников. Первый требуется настроить под собственный Firebase-проект; второй создаётся Android Studio локально.
 5. В репозитории нет backend-папки и SQL DDL.
 6. Подготовка `deletion_requests` сохраняет текст обращения и статус `prepared`; это не равнозначно фактической отправке запроса внешнему сервису.
